@@ -1,7 +1,11 @@
 # TFM
 En este repositorio se irá desarrollando el Trabajo Fin de Master del master Ciencia de Datos y Desarrollo de IA
 
+**Entrega 1**
+
 En el archivo 01_ideas_producto se han descrito brevemente 3 ideas de producto. De una de las ideas se ha explicado también de dónde se obtendrían los datos necesarios para su desarrollo.
+
+**Entrega 2**
 
 En el archivo 02_datos_y_preparación se indican los datos que se han utilizado, con sus fuentes y cómo se hará el flujo raw --> processed --> gold
 
