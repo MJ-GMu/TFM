@@ -23,3 +23,9 @@ RedMeteorológica_EVEGA Leiro_diaria_01-01-2015_to_25-11-2018.csv   Es uno de lo
 clima_clean.csv  Son los datos limpios de clima
 
 incendios_clean.csv  Son los datos limpios de incendios
+
+**Entrega 3**
+En el archivo 03_machine_learning se indican los datos que se utilizan y los modelos que se han estudiado con sus métricas para tomar decisiones.
+
+Se incluye el notebook machine_learning.ipynb que entrena y muestra las métricas de varios modelos utilizando un data set de data/gold concreto (versionado). Se ha incluido el archivo de data set en data/gold
+
