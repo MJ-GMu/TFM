@@ -29,3 +29,6 @@ En el archivo 03_machine_learning se indican los datos que se utilizan y los mod
 
 Se incluye el notebook machine_learning.ipynb que entrena y muestra las métricas de varios modelos utilizando un data set de data/gold concreto (versionado). Se ha incluido el archivo de data set en data/gold
 
+**Entrega 4**
+En el archivo 04_diseno_frontal_ux.md se indica cómo será el diseño frontal con un boceto.
+Se incluye también el archivo del boceto: Mockup.jpg
